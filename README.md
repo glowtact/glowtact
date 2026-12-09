@@ -15,8 +15,9 @@ How to build a GlowTact flat sensor, from casting the gel to the first tactile i
 
 
 ## Video 
+[![Build Your Own Tactile Sensor from Scratch! | Open-Source GlowTact](https://i.ytimg.com/vi/nVRTJqMLo5k/hqdefault.jpg)](https://www.youtube.com/watch?v=nVRTJqMLo5k)
 
-- English: [YouTube](YOUTUBE_LINK)
+- English: [YouTube](https://www.youtube.com/watch?v=nVRTJqMLo5k)
 - 中文：[哔哩哔哩](BILIBILI_LINK)
 
 ## Written guide 
