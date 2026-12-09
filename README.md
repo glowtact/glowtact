@@ -9,6 +9,21 @@ Extracted from the ProbingPi data-collection project so it can be used from
 any codebase. Depends on NumPy + OpenCV + PyYAML; heavier things (Open3D,
 matplotlib, pyudev) are optional and imported lazily.
 
+# GlowTact Tutorial 
+
+How to build a GlowTact flat sensor, from casting the gel to the first tactile image.
+
+
+## Video 
+
+- English: [YouTube](YOUTUBE_LINK)
+- 中文：[哔哩哔哩](BILIBILI_LINK)
+
+## Written guide 
+
+- [English](tutorial_en.md)
+- [中文](tutorial_zh.md)
+
 ## Install
 
 ```bash
@@ -72,7 +87,6 @@ register_camera_opener(lambda camera, config, **kw: my_open(config, camera, **kw
 (ProbingPi does exactly this in its `scripts/tactile/common/capture.py`.)
 
 ## Docs
-- [Fabrication tutorial (English)](docs/tutorial/tutorial_en.md)
-- [制作教程（中文）](docs/tutorial/tutorial_zh.md)
+
 - `docs/glowtact_sensor.md` — capturing data with the sensor
 - `docs/glowtact_shear.md` — the shear-tracking pipeline and its evaluation
