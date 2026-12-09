@@ -9,17 +9,17 @@ Extracted from the ProbingPi data-collection project so it can be used from
 any codebase. Depends on NumPy + OpenCV + PyYAML; heavier things (Open3D,
 matplotlib, pyudev) are optional and imported lazily.
 
-# GlowTact Tutorial 
+## GlowTact Tutorial 
 
 How to build a GlowTact flat sensor, from casting the gel to the first tactile image.
 
 
-## Video 
+### Video 
 
 - English: [YouTube](https://www.youtube.com/watch?v=nVRTJqMLo5k)
 - 中文：[哔哩哔哩](BILIBILI_LINK)
 
-## Written guide 
+### Written guide 
 
 - [English](tutorial_en.md)
 - [中文](tutorial_zh.md)
