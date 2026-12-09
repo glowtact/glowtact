@@ -9,6 +9,19 @@ Sensitivity and Spatial Resolution.
 This repository provides hardware assembly tutorials, software tools, and documentation for building and using GlowTact sensors. The software library supports camera streaming, tactile image processing, 3D reconstruction, force estimation, fisheye correction, and shear tracking.
 
 
+## Table of Contents
+
+- [Hardware Assembly](#hardware-assembly)
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Calibration](#calibration)
+- [3D Shape Reconstruction](#3d-shape-reconstruction)
+- [Force Estimation](#force-estimation)
+- [Shear Tracking](#shear-tracking)
+- [Documentation](#documentation)
+- [Library Overview](#library-overview)
+- [Citation](#citation)
+  
 ## Hardware Assembly
 
 Follow our step-by-step tutorial to build your own 
