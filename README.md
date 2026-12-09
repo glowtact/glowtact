@@ -21,8 +21,8 @@ How to build a GlowTact flat sensor, from casting the gel to the first tactile i
 
 ### Written guide 
 
-- [English](tutorial_en.md)
-- [中文](tutorial_zh.md)
+- [English](docs/tutorial/tutorial_en.md)
+- [中文](docs/tutorial/tutorial_zh.md)
 
 ## Install
 
