@@ -72,6 +72,7 @@ register_camera_opener(lambda camera, config, **kw: my_open(config, camera, **kw
 (ProbingPi does exactly this in its `scripts/tactile/common/capture.py`.)
 
 ## Docs
-
+- [Fabrication tutorial (English)](docs/tutorial/tutorial_en.md)
+- [制作教程（中文）](docs/tutorial/tutorial_zh.md)
 - `docs/glowtact_sensor.md` — capturing data with the sensor
 - `docs/glowtact_shear.md` — the shear-tracking pipeline and its evaluation
