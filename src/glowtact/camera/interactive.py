@@ -59,11 +59,11 @@ class _VideoRecorder(threading.Thread):
             raise RuntimeError(f"could not open VideoWriter for {path}")
         self.frames_written = 0
         self.start_monotonic = time.monotonic()
-        self._stop = threading.Event()
+        self._stop_event = threading.Event()
 
     def run(self):
         last = -1
-        while not self._stop.is_set():
+        while not self._stop_event.is_set():
             item = self.cam._reader.wait_for_new(last, timeout=1.0)
             if item is None:
                 continue
@@ -81,7 +81,7 @@ class _VideoRecorder(threading.Thread):
         return time.monotonic() - self.start_monotonic
 
     def stop(self):
-        self._stop.set()
+        self._stop_event.set()
         if self.is_alive():
             self.join(timeout=3.0)
         self._writer.release()

@@ -43,15 +43,15 @@ class _LatestFrameReader(threading.Thread):
         self._frame = None
         self._seq = 0
         self._t_ns = 0
-        self._stop = threading.Event()
+        self._stop_event = threading.Event()
         self._error = None
 
     def run(self):
-        while not self._stop.is_set():
+        while not self._stop_event.is_set():
             ok, frame = self._cap.read()
             if not ok or frame is None:
                 self._error = RuntimeError("frame grab failed")
-                if self._stop.wait(0.05):
+                if self._stop_event.wait(0.05):
                     break
                 continue
             with self._cond:
@@ -75,7 +75,7 @@ class _LatestFrameReader(threading.Thread):
             return self._seq, self._frame, self._t_ns
 
     def stop(self):
-        self._stop.set()
+        self._stop_event.set()
         with self._cond:
             self._cond.notify_all()
         if self.is_alive():
@@ -164,7 +164,7 @@ class GlowTactCamera:
     def frames(self, timeout=2.0):
         """Generator yielding each new frame until the camera is closed."""
         last = -1
-        while not self._reader._stop.is_set():
+        while not self._reader._stop_event.is_set():
             item = self._reader.wait_for_new(last, timeout)
             if item is None:
                 continue
