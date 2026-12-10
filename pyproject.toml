@@ -12,6 +12,7 @@ dependencies = [
     "numpy",
     "opencv-python",
     "pyyaml",
+    "scipy",
 ]
 
 [project.optional-dependencies]

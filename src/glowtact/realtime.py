@@ -114,7 +114,7 @@ class ReconstructionWorker(threading.Thread):
         self._reference = None
         self._version = 0
         self._retare = threading.Event()
-        self._stop = threading.Event()
+        self._stop_event = threading.Event()
 
     def request_retare(self):
         """Ask the worker to adopt the next frame as the untouched baseline."""
@@ -144,13 +144,13 @@ class ReconstructionWorker(threading.Thread):
                          float(height.max()))
 
     def run(self):
-        while not self._stop.is_set():
+        while not self._stop_event.is_set():
             frame = self._step()
             if frame is not None:
                 self.latest.publish(frame)
 
     def stop(self):
-        self._stop.set()
+        self._stop_event.set()
 
 
 # --------------------------------------------------------------- render loops --
